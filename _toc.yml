@@ -2,30 +2,47 @@ format: jb-book
 root: intro
 parts:
 
-- caption: 1. Intro
+- caption: 1. Primeros pasos
   chapters:
   - file: docs/ch1/lesson1
   - file: docs/ch1/lesson2
   - file: docs/ch1/lesson3
   - file: docs/ch1/lesson4
 
-- caption: 2. Geospatial AI
+- caption: 2. IA geoespacial
   chapters:
   - file: docs/ch2/lesson1
   - file: docs/ch2/lesson2
+  - file: docs/ch2/lesson3
 
-- caption: 3. Object Detection
+- caption: 3. Encontrar patrones espaciales
   chapters:
   - file: docs/ch3/lesson1
   - file: docs/ch3/lesson2
+  - file: docs/ch3/lesson3
 
-- caption: 4. Vision-Language
+- caption: 4. Detectar objetos en fotos
   chapters:
   - file: docs/ch4/lesson1
   - file: docs/ch4/lesson2
-  - file: docs/ch4/lesson3
 
-- caption: 5. Classification
+- caption: 5. Comprender fotos con IA
   chapters:
   - file: docs/ch5/lesson1
   - file: docs/ch5/lesson2
+  - file: docs/ch5/lesson3
+  - file: docs/ch5/lesson4
+
+- caption: 6. Mapear la cobertura terrestre con satélites
+  chapters:
+  - file: docs/ch6/lesson1
+  - file: docs/ch6/lesson2
+  - file: docs/ch6/lesson3
+  - file: docs/ch6/lesson4
+
+- caption: 7. Mapear hábitats de mosquitos
+  chapters:
+  - file: docs/ch7/lesson1
+  - file: docs/ch7/lesson2
+  - file: docs/ch7/lesson3
+  - file: docs/ch7/lesson4

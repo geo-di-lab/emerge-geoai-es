@@ -1,17 +1,17 @@
 # Introducción a la inteligencia artificial
 
+*Nota: Esta traducción fue generada automáticamente y puede contener errores o imprecisiones. Consulta la [versión original en inglés](https://geo-di-lab.github.io/emerge-geoai/docs/ch2/lesson1.html).*
+
 La inteligencia artificial (IA) se refiere a sistemas informáticos capaces de realizar tareas que normalmente requieren inteligencia humana. Puedes pensar en la IA como un software que aprende patrones a partir de ejemplos y toma decisiones o hace predicciones basándose en lo que ha aprendido.
 
 Existen dos categorías principales de IA que encontrarás:
 
 ### IA analítica
-
 La **IA analítica** examina datos para encontrar patrones, hacer predicciones y extraer información útil. Puede realizar tareas repetitivas de manera automática y consistente, lo cual resulta especialmente útil para proyectos de ciencia participativa que pueden tener miles de fotografías.
 
 *Ejemplos:* identificar especies en fotografías, predecir patrones meteorológicos y detectar enfermedades en imágenes médicas.
 
 ### IA generativa
-
 La **IA generativa** crea contenido nuevo, como texto e imágenes. Probablemente hayas visto muchos ejemplos en ChatGPT, pero este tipo de IA también se utiliza para generar descripciones de imágenes, analizar sentimientos y realizar muchas otras tareas.
 
 **Esta lección se centra en la IA analítica y sus aplicaciones en la ciencia participativa.**
@@ -38,7 +38,7 @@ La IA aprende a partir de miles de ejemplos etiquetados. Si le muestras 10,000 f
 
 ### 2. Regresión: predecir valores continuos
 
-La regresión predice un número o una medida en lugar de una categoría. La IA aprende las relaciones entre distintas mediciones. Si le muestras datos históricos de temperatura, humedad y luz solar junto con mediciones del crecimiento de plantas, puede aprender a predecir cuánto crecerá una planta bajo condiciones específicas.
+La regresión predice un número o una medida, como una temperatura o un conteo. La IA aprende las relaciones entre distintas mediciones. Si le muestras datos históricos de temperatura, humedad y luz solar junto con mediciones del crecimiento de plantas, puede aprender a predecir cuánto crecerá una planta bajo condiciones específicas.
 
 **Aplicaciones:**
 - Predecir niveles de contaminación, por ejemplo, "concentración de PM2.5: 45 μg/m³", a partir de lecturas de sensores
@@ -84,6 +84,20 @@ La IA de visión y lenguaje comprende tanto imágenes como texto. Esto le permit
 
 ---
 
+### 6. Aprendizaje no supervisado: encontrar grupos y rarezas
+
+Todos los ejemplos anteriores aprenden a partir de ejemplos etiquetados (una fotografía junto con la respuesta correcta). Esto se llama **aprendizaje supervisado**. El **aprendizaje no supervisado** trabaja con datos que no tienen etiquetas. La IA busca una estructura por sí sola.
+
+- El **agrupamiento (clustering)** reúne en grupos las cosas que se parecen. Por ejemplo, puede agrupar lugares de un mapa que se ven parecidos desde el espacio, o encontrar sitios donde muchas observaciones están cerca unas de otras.
+- La **detección de anomalías** encuentra cosas que se ven muy diferentes del resto. Por ejemplo, puede señalar una observación con una ubicación en medio del océano o un conteo que parece imposible.
+
+**Aplicaciones:**
+- Encontrar "puntos calientes" donde se reportaron muchos hábitats de mosquitos
+- Agrupar píxeles satelitales en tipos de paisaje antes de que alguien los etiquete
+- Detectar errores en los datos de ciencia participativa antes del análisis
+
+---
+
 ## Uso responsable de la IA
 
 Es importante recordar que la **IA analítica funciona mejor cuando trabaja en colaboración con las personas**. En la ciencia participativa:
@@ -100,7 +114,6 @@ Esta colaboración permite que quienes participan en proyectos de ciencia partic
 ## Primeros pasos
 
 Muchos proyectos de ciencia participativa ya incorporan IA analítica. Puedes encontrar proyectos en plataformas como:
-
 - [iNaturalist](https://www.inaturalist.org/)
 - [SciStarter](https://scistarter.org/)
 - [CitSci.org](https://citsci.org/)

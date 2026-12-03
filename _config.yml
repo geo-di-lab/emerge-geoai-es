@@ -22,7 +22,7 @@ bibtex_bibfiles:
 
 # Información sobre la ubicación del libro en la web
 repository:
-  url: https://github.com/geo-di-lab/emerge-geoai
+  url: https://github.com/geo-di-lab/emerge-geoai-es
   branch: main
 
 launch_buttons:

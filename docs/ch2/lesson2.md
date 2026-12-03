@@ -1,5 +1,7 @@
 # Introducción a la IA geoespacial
 
+*Nota: Esta traducción fue generada automáticamente y puede contener errores o imprecisiones. Consulta la [versión original en inglés](https://geo-di-lab.github.io/emerge-geoai/docs/ch2/lesson2.html).*
+
 La IA geoespacial, o GeoAI, combina la inteligencia artificial, la ciencia geoespacial y el análisis de datos. Este campo aplica técnicas de aprendizaje automático y aprendizaje profundo a datos vinculados con ubicaciones, lo que permite extraer información de imágenes satelitales, fotografías aéreas, datos de GPS y otras fuentes de información espacial.
 
 El componente espacial distingue a la GeoAI de otras aplicaciones de inteligencia artificial. El análisis con GeoAI tiene en cuenta dónde se encuentran los elementos, cómo se relacionan espacialmente con su entorno y cómo cambian los patrones a través de los paisajes y con el paso del tiempo.
@@ -41,24 +43,39 @@ La teledetección proporciona una cobertura espacial continua, mientras que la c
 
 ---
 
+## Qué hace diferente a la GeoAI
+
+### Las cosas cercanas se parecen
+
+La [primera ley de la geografía de Tobler](https://gisgeography.com/tobler-first-law-of-geography/) establece que "todo está relacionado con todo lo demás, pero las cosas cercanas están más relacionadas que las distantes". Por ejemplo, dos patios traseros en la misma calle suelen tener árboles parecidos, un clima parecido y mosquitos parecidos. Esto se conoce como **autocorrelación espacial**.
+
+Esto es importante cuando ponemos a prueba un modelo de IA. Una forma común de probar un modelo es ocultar el 20% de los datos, entrenar con el otro 80% y revisar las respuestas en la parte oculta. Si los puntos ocultos están justo al lado de los puntos de entrenamiento, la prueba es demasiado fácil. El modelo ya ha visto casi el mismo lugar. Su puntuación parece mejor de lo que realmente es.
+
+Una prueba más justa oculta áreas completas del mapa a la vez. Así, el modelo debe hacer predicciones para lugares que nunca ha visto. Probarás ambos tipos de pruebas en el Capítulo 6.
+
+### Dónde busca la gente determina los datos
+
+Los datos de ciencia participativa provienen de lugares a los que las personas voluntarias pueden llegar: cerca de casas, escuelas, parques y carreteras. Muchas menos observaciones provienen de pantanos, granjas o vecindarios con menos personas voluntarias. Esto se llama **sesgo de muestreo**.
+
+El sesgo de muestreo puede confundir a un modelo de IA. Si la mayoría de los reportes de mosquitos provienen de ciudades, un modelo puede aprender que "los mosquitos viven donde vive la gente", en parte porque ahí es donde la gente buscó. Los buenos proyectos de GeoAI miden este sesgo y lo toman en cuenta. Lo mapearás en el Capítulo 3 y lo corregirás en el Capítulo 7.
+
+---
+
 ## Creación de sistemas eficaces de GeoAI y ciencia participativa
 
 Una integración exitosa requiere una recopilación de datos estandarizada:
-
 - Fotografías con GPS y metadatos consistentes
 - Formularios de observación estructurados que la GeoAI pueda procesar
 - Coordinación temporal entre el paso de los satélites y las observaciones de campo
 - Mecanismos de control de calidad para los datos enviados
 
 Las personas voluntarias también deben recibir beneficios por sus contribuciones:
-
 - Mapas personalizados que muestren cómo sus datos mejoran el análisis regional
 - Predicciones para su área local basadas en conjuntos de datos combinados
 - Notificaciones cuando las imágenes satelitales confirmen sus observaciones
 - Reconocimiento cuando sus datos contribuyan a investigaciones publicadas
 
 Los sistemas eficaces proporcionan:
-
 - Aplicaciones móviles que orientan la recopilación de datos sin exigir conocimientos técnicos
 - Retroalimentación visual que muestra cómo las observaciones de las personas voluntarias se relacionan con las imágenes satelitales
 - Aprendizaje progresivo, en el que las tareas iniciales son sencillas y luego avanzan hacia observaciones más complejas
